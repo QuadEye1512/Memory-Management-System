@@ -134,10 +134,6 @@ Contributions are welcome! Feel free to:
 - Suggest new features
 - Submit pull requests
 
-## 📄 License
-
-This project is licensed under the MIT License.
-
 ## 👨‍💻 Author
 
 Your Name - [QuadEye1512](https://github.com/QuadEye1512)
