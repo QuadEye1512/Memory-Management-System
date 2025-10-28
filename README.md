@@ -140,7 +140,7 @@ This project is licensed under the MIT License.
 
 ## 👨‍💻 Author
 
-Your Name - [Your GitHub](https://github.com/yourusername)
+Your Name - [QuadEye1512](https://github.com/QuadEye1512)
 
 ## 🙏 Acknowledgments
 
